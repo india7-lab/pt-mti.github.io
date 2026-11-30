@@ -14,9 +14,7 @@ This list is not only a reference guide for early-stage founders but also a clea
 
 The following are the 12 Startup Ideas that PT Metro Timur Indonusa hopes to find. If you are building a startup in these areas, we very much look forward to speaking with you.
 
-**1. Agent Operating System
-
-**
+## 1. Agent Operating System
 
 The vast majority of the global workforce does not sit at a desk. But in physical industries such as construction, maintenance, agriculture, and fleet operations, management software has seen almost no substantive progress over the past two decades. PT Metro Timur Indonusa hopes to find a new-generation operating system capable of coordinating three types of workers: "human employees, robotic equipment, and AI agents." In Southeast Asia, this means helping large traditional offline industries achieve genuine digital scheduling and management.
 
